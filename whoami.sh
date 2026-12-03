@@ -22,7 +22,7 @@ fi
 cols=$(tput cols 2>/dev/null || printf '%s' "${COLUMNS:-80}")
 rows=$(tput lines 2>/dev/null || printf '%s' "${LINES:-24}")
 
-mapfile -t title_lines <<< "$(figlet 'Whoami')"
+mapfile -t title_lines <<< "$(figlet 'Quem sou eu?')"
 lines=("${title_lines[@]}" '' "Nome: $NOME" "Idade: $IDADE" "Profissão: $PROFISSAO" '' 'Curiosidades:')
 
 for curiosidade in "${CURIOSIDADES[@]}"; do

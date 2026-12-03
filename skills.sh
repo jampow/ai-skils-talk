@@ -6,7 +6,7 @@ if ! command -v figlet >/dev/null 2>&1; then
   exit 1
 fi
 
-title=$(figlet 'Skills')
+title=$(figlet 'Skills' | lolcat)
 subtitle='Do básico ao avançado'
 
 mapfile -t title_lines <<< "$title"
