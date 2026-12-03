@@ -10,14 +10,14 @@ description: >
 
 # Planejamento de viagem
 
-Planeje viagens corporativas usando referências sob demanda e scripts determinísticos.
+Planeje viagens corporativas usando referências sob demanda.
 
 ## Fluxo
 
 1. Confirme objetivo, origem e destino e compromissos.
 2. Leia somente a referência necessária em `references/`.
 3. Monte o itinerário considerando fusos horários.
-4. Calcule custos com os scripts disponíveis.
+4. Estime os custos com base nas informações disponíveis e explicite as premissas; não apresente estimativas como cotações reais.
 5. Separe opções viáveis, descartadas e pendências.
 6. Finalize com premissas explícitas.
 

@@ -11,7 +11,7 @@ A solicitação contém palavras compatíveis com o cabeçalho:
 - “hotel”
 - “orçamento”
 
-Nome da skill: `plan-campinas-paris`
+Nome da skill: `plan-trip`
 
 Somente após o reconhecimento o corpo da skill é carregado.
 
